@@ -1,0 +1,12 @@
+{
+  "name": "youth-horizon-network",
+  "version": "1.0.0",
+  "description": "Youth Horizon Network website backend for contact and registration forms.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
